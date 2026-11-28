@@ -13,8 +13,8 @@ export default function About() {
         人的三要素（审美/体系/数据）× AI 的三要素互补整合，事前提假设、过程中打磨、事后复盘迭代。
       </p>
       <p className="text-[#6e6e73] leading-relaxed mb-8">
-        与拆AI工作坊（<a href="https://chai.aibay.asia" className="text-[#0071e3]">chai.aibay.asia</a>，工具课）形成上下两级：
-        拆AI 教你拆一个真软件，一堂版教你拆自己的真场景。
+        与 AI 工具入门课（<a href="https://chai.aibay.asia" className="text-[#0071e3]">chai.aibay.asia</a>）形成上下两级：
+        工具课教你吃透一个真软件，一堂版教你把自己的真场景做成工作流。
       </p>
       <Link to="/" className="text-[#0071e3]">← 返回首页</Link>
     </div>
