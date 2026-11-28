@@ -13,7 +13,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-indigo-50 via-white to-white" />
         <div className="relative max-w-6xl mx-auto px-4 pt-28 pb-20 text-center">
           <div className="inline-flex items-center gap-2 text-[13px] font-medium text-indigo-600 bg-indigo-500/10 rounded-full px-4 py-1.5 mb-6">
-            一堂·AI FDE 工作坊 · 3 小时 · 广州
+            AI FDE 工作坊 · 3 小时 · 广州
           </div>
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight leading-tight mb-6">
             把 AI 变成生产力，

@@ -34,7 +34,7 @@ export default function YitangNavbar() {
     }`}>
       <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2">
-          <span className="text-[19px] font-bold tracking-tight text-[#1d1d1f]">一堂·AI FDE</span>
+          <span className="text-[19px] font-bold tracking-tight text-[#1d1d1f]">AI FDE 工作坊</span>
         </Link>
         <div className="hidden md:flex items-center gap-7">
           {navLinks.map((l) =>

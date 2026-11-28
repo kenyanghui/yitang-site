@@ -14,25 +14,25 @@ const principles = [
 ]
 
 const team = [
-  { k: '主理人 · 杨辉', d: '企业 AI 落地教练，一堂双三角方法论提出者，20 年上百家企业咨询与培训经历。' },
+  { k: '主理人 · 杨辉', d: '企业 AI 落地教练，一堂双三角方法论践行者，20 年上百家企业咨询与培训经历。' },
   { k: 'FDE 教练团', d: '一群在真实业务线做过 AI 工程的工程师，负责把方法论落到每个人的具体场景里。' },
 ]
 
 export default function About() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-20">
-      <p className="text-[13px] font-semibold text-indigo-600 mb-3">关于一堂</p>
+      <p className="text-[13px] font-semibold text-indigo-600 mb-3">关于工作坊</p>
       <h1 className="text-3xl font-bold tracking-tight text-[#1d1d1f] mb-6">让中小企业老板，用自己的双手把 AI 变成生产力</h1>
       <p className="text-[#6e6e73] leading-relaxed mb-4">
-        一堂是一个面向中小企业创业者与老板的 AI 落地工作坊。我们不卖课、不卖工具、不替你做——我们教你一套判断框架，
+        AI FDE 工作坊是一个面向中小企业创业者与老板的 AI 落地工作坊，以一堂双三角方法论为课程主线。我们不卖课、不卖工具、不替你做——我们教你一套判断框架，
         让你在 3 小时里亲手把 AI 接进自己的业务，带走一件当场做出来的东西。
       </p>
       <p className="text-[#6e6e73] leading-relaxed mb-8">
-        从 2026 年秋季的第一场开始，一堂数十位老板、创业者在这里画出了自己的第一张双三角画布。
-        它不依附于任何一个平台、任何一家公司——它是一群相信「工具会过时、框架不会」的人，共同攒出来的一套做法。
+        从 2026 年秋季的第一场开始，数十位老板、创业者在这里画出了自己的第一张双三角画布。
+        工作坊由杨辉老师独立开办，现阶段不是一堂官方合作的工作坊——方法论是公开的，课是我们自己备的；一群相信「工具会过时、框架不会」的人，把它攒成了一套做法。
       </p>
 
-      <h2 className="text-[15px] font-bold text-[#1d1d1f] mb-4">一堂为谁而做</h2>
+      <h2 className="text-[15px] font-bold text-[#1d1d1f] mb-4">工作坊为谁而做</h2>
       <div className="grid sm:grid-cols-3 gap-3 mb-10">
         {who.map((w) => (
           <div key={w.k} className="rounded-2xl bg-indigo-500/10 p-5">
@@ -56,7 +56,7 @@ export default function About() {
 
       <h2 className="text-[15px] font-bold text-[#1d1d1f] mb-4">方法论：双三角与飞轮</h2>
       <p className="text-[#6e6e73] leading-relaxed mb-5">
-        老板学 AI 最大的坑，是把 AI 当成一个单点工具去「学」。一堂用双三角框架把问题分开看：
+        老板学 AI 最大的坑，是把 AI 当成一个单点工具去「学」。一堂双三角方法论把问题分开看：
         人这一侧有三要素，AI 那一侧也有三要素，结果不好往往不是谁的问题，而是某一角不够强。
         对着六个角逐项看，才知道该补哪里。
       </p>
@@ -85,7 +85,7 @@ export default function About() {
           ))}
         </div>
         <p className="text-[13px] text-[#6e6e73] leading-relaxed mt-3">
-          一堂的工作坊是「启动」阶段的主战场：先跑通一次，后面的加速、复利、迁移才有得谈。
+          我们的工作坊是「启动」阶段的主战场：先跑通一次，后面的加速、复利、迁移才有得谈。
         </p>
       </div>
 
@@ -109,7 +109,7 @@ export default function About() {
       </p>
 
       <div className="border-t border-black/[.06] pt-6 text-[13px] text-[#86868b] leading-relaxed">
-        一堂·AI FDE 工作坊由广州心光信息咨询有限公司提供培训服务支持，方法论与课程内容源自一线实践，持续迭代。
+        AI FDE 工作坊由杨辉老师开办、广州心光信息咨询有限公司提供培训服务支持。课程以一堂双三角方法论为主线，现阶段不是一堂官方合作的工作坊；课程内容由我们自主设计并持续迭代。
       </div>
 
       <Link to="/" className="inline-block mt-8 text-[#0071e3]">← 返回首页</Link>

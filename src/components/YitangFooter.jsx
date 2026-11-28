@@ -6,7 +6,7 @@ export default function YitangFooter() {
       <div className="max-w-6xl mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-2">
-            <div className="text-[17px] font-bold text-[#1d1d1f] mb-2">一堂·AI FDE</div>
+            <div className="text-[17px] font-bold text-[#1d1d1f] mb-2">AI FDE 工作坊</div>
             <p className="text-[13px] leading-relaxed text-[#86868b] max-w-sm">
               把 AI 变成生产力，先画出你的双三角。3 小时工作坊，当场画布 + 跑通最小 FDE。
             </p>
@@ -30,7 +30,7 @@ export default function YitangFooter() {
           </div>
         </div>
         <div className="mt-10 pt-6 border-t border-black/[.06] text-[12px] text-[#86868b] flex flex-col md:flex-row justify-between gap-2">
-          <span>© 2026 一堂·AI FDE</span>
+          <span>© 2026 AI FDE 工作坊</span>
           <span>ICP 备 xxx 号</span>
         </div>
       </div>
