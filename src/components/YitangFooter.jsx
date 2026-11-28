@@ -24,7 +24,7 @@ export default function YitangFooter() {
           <div>
             <div className="text-[12px] font-semibold text-[#1d1d1f] mb-3">姊妹站</div>
             <ul className="space-y-2 text-[13px] text-[#6e6e73]">
-              <li><a href="https://chai.aibay.asia/" target="_blank" rel="noreferrer" className="hover:text-[#0071e3] transition-colors">AI 工具入门课 ↗</a></li>
+              <li><a href="https://chai.aibay.asia/" target="_blank" rel="noreferrer" className="hover:text-[#0071e3] transition-colors">拆AI工具课 ↗</a></li>
               <li><Link to="/about" className="hover:text-[#0071e3] transition-colors">关于我们</Link></li>
             </ul>
           </div>
