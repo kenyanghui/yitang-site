@@ -221,7 +221,7 @@ export default function Home() {
             <p>11 月 29 日（周日）14:00–17:00</p>
             <p>广州市越秀区培正路 5 号 107</p>
           </div>
-          <p className="text-[15px] text-[#6e6e73] mb-2">费用 199 元 · 限 15 人 · 会员非会员同价</p>
+          <p className="text-[15px] text-[#6e6e73] mb-2">费用 199 元 · 限 15 人</p>
           <p className="text-[13px] text-[#86868b] mb-10">面向想把 AI 变成生产力 / 生意的人 · 先修要求：无</p>
           <a href="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-8 py-3.5 hover:bg-indigo-500 transition-colors">
             报名工作坊
