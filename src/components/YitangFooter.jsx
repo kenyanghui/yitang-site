@@ -18,6 +18,7 @@ export default function YitangFooter() {
               <li><a href="/fde/" className="hover:text-[#0071e3] transition-colors">报名工作坊</a></li>
               <li><a href="/#ymodel" className="hover:text-[#0071e3] transition-colors">Y模型</a></li>
               <li><a href="/#dual" className="hover:text-[#0071e3] transition-colors">双三角</a></li>
+              <li><a href="/#roadmap" className="hover:text-[#0071e3] transition-colors">排期</a></li>
               <li><a href="/fde/canvas.html" className="hover:text-[#0071e3] transition-colors">双三角画布</a></li>
               <li><a href="/fde/guide.html" className="hover:text-[#0071e3] transition-colors">指南</a></li>
               <li><a href="/workshop/first/" className="hover:text-[#0071e3] transition-colors">共创</a></li>

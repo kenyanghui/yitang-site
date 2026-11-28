@@ -5,6 +5,7 @@ const navLinks = [
   { path: '/#ymodel', label: 'Y模型', hash: 'ymodel' },
   { path: '/#dual', label: '双三角', hash: 'dual' },
   { path: '/#agenda', label: '课程', hash: 'agenda' },
+  { path: '/#roadmap', label: '排期', hash: 'roadmap' },
   { path: '/fde/canvas.html', label: '画布', external: true },
   { path: '/fde/guide.html', label: '指南', external: true },
   { path: '/workshop/first/', label: '共创', external: true },
