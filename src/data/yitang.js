@@ -40,7 +40,7 @@ export const FUNNEL = {
   title: '三线出口',
   tagline: '从工作坊出发，三条路径各有去处。',
   lines: [
-    { k: 'AI 工具入门课', d: '逐个吃透真实 AI 软件，人人可学的入门线', href: 'https://chai.aibay.asia/', external: true, tile: 'bg-sky-500/10', num: 'text-sky-600' },
+    { k: '拆AI工具课', d: '逐个吃透真实 AI 软件，人人可学的入门线', href: 'https://chai.aibay.asia/', external: true, tile: 'bg-sky-500/10', num: 'text-sky-600' },
     { k: '建AI工作流', d: '个人 AI 工作流底座，把能力装进系统', href: '#flywheel', tile: 'bg-indigo-500/10', num: 'text-indigo-600' },
     { k: 'FDE 企业定制', d: '驻场式 Forward Deployed Engineer，30 万级咨询交付', href: '#funnel', tile: 'bg-amber-500/10', num: 'text-amber-600' },
   ],
