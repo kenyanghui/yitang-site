@@ -20,9 +20,16 @@ export default function Home() {
             <br />
             先画出你的<span className="bg-gradient-to-r from-indigo-500 to-sky-500 bg-clip-text text-transparent">双三角</span>
           </h1>
-          <p className="text-[17px] md:text-lg text-[#6e6e73] max-w-2xl mx-auto mb-10 leading-relaxed">
-            3 小时工作坊：当场画出双三角画布，跑通你的最小 FDE。
+          <p className="text-[17px] md:text-lg text-[#6e6e73] max-w-2xl mx-auto mb-6 leading-relaxed">
+            3 小时工作坊：以双三角方法论为主线，当场画出双三角画布，跑通你的最小 FDE。
           </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-x-6 gap-y-2 text-[14px] text-[#6e6e73] mb-10">
+            <span>11 月 29 日（周日）14:00–17:00</span>
+            <span className="hidden sm:inline text-black/20">|</span>
+            <span>广州市越秀区培正路 5 号 107</span>
+            <span className="hidden sm:inline text-black/20">|</span>
+            <span>199 元 · 限 15 人</span>
+          </div>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a href="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-7 py-3 hover:bg-indigo-500 transition-colors">
               报名工作坊
@@ -40,7 +47,7 @@ export default function Home() {
             <div className="h-1.5 bg-gradient-to-r from-indigo-600 via-indigo-500 to-sky-500" />
             <div className="p-8 md:p-12">
               <div className="inline-flex items-center gap-2 text-[13px] font-medium text-indigo-600 bg-indigo-500/10 rounded-full px-4 py-1.5 mb-5">
-                第一期 · 2026.11.01 已交付 · 完整自学材料已开放
+                第一期 · 2026.11.29 周日开课 · 完整材料已开放
               </div>
               <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-[#1d1d1f] mb-4">
                 第一期工作坊 · 完整自学版
@@ -209,8 +216,12 @@ export default function Home() {
 
       <section className="py-24 bg-gradient-to-b from-indigo-50 to-white">
         <div className="max-w-3xl mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">下一期 · 待定</h2>
-          <p className="text-[#6e6e73] mb-2">地点：广州（具体场地报名后通知）</p>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">第一期 · 11 月 29 日开课</h2>
+          <div className="text-[17px] text-[#3a3a3c] leading-relaxed mb-2">
+            <p>11 月 29 日（周日）14:00–17:00</p>
+            <p>广州市越秀区培正路 5 号 107</p>
+          </div>
+          <p className="text-[15px] text-[#6e6e73] mb-2">费用 199 元 · 限 15 人 · 会员非会员同价</p>
           <p className="text-[13px] text-[#86868b] mb-10">面向想把 AI 变成生产力 / 生意的人 · 先修要求：无</p>
           <a href="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-8 py-3.5 hover:bg-indigo-500 transition-colors">
             报名工作坊
