@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Y_MODEL, DUAL_TRIANGLE, FLYWHEEL, FUNNEL, AGENDA, FAQ } from '../data/yitang'
+import { Y_MODEL, DUAL_TRIANGLE, FLYWHEEL, FUNNEL, AGENDA, FAQ, ROADMAP } from '../data/yitang'
 
 const audience = [
   { k: '想把 AI 变成生产力的人', d: '个人效能党：让 AI 真正替你干活，而不是聊着玩。' },
@@ -50,7 +50,7 @@ export default function Home() {
                 第一期 · 2026.11.29 周日开课 · 完整材料已开放
               </div>
               <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-[#1d1d1f] mb-4">
-                第一期工作坊 · 完整自学版
+                双三角工作坊 · 内容工厂 · 搭建公众号自动化流水线
               </h2>
               <p className="text-[17px] text-[#6e6e73] max-w-3xl leading-relaxed mb-10">
                 ima 知识库 + WorkBuddy 工作流 + 公众号自动流水线，3 小时材料全开放，照着做完就是你的。
@@ -77,6 +77,52 @@ export default function Home() {
                   先看课前准备
                 </a>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roadmap" className="py-20 scroll-mt-16">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <div className="inline-flex items-center gap-2 text-[13px] font-medium text-sky-600 bg-sky-500/10 rounded-full px-4 py-1.5 mb-5">未来排期与展望</div>
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-[#1d1d1f] mb-3">{ROADMAP.title}</h2>
+            <p className="text-[#6e6e73] max-w-3xl mx-auto leading-relaxed">{ROADMAP.tagline}</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {ROADMAP.modules.map((m, mi) => {
+              const liveN = m.lects.filter((l) => l.live).length
+              return (
+                <div key={m.no} className="rounded-3xl bg-[#f5f5f7] p-6 flex flex-col">
+                  <div className="flex items-baseline justify-between mb-2">
+                    <span className="text-[12px] font-semibold tracking-widest text-indigo-600">{m.no}</span>
+                    <span className="text-[12px] text-[#6e6e73]">{liveN} / {m.lects.length} 讲已上线</span>
+                  </div>
+                  <h3 className="text-[18px] font-bold text-[#1d1d1f] mb-2">{m.k}</h3>
+                  <p className="text-[13px] text-[#6e6e73] leading-relaxed mb-4">{m.sub}</p>
+                  <ul className="space-y-2 mb-4 flex-1">
+                    {m.lects.map((l) => (
+                      <li key={l.no} className="flex items-start gap-2 text-[14px]">
+                        <span className={`mt-[7px] w-2 h-2 rounded-full shrink-0 ${l.live ? 'bg-indigo-600' : 'bg-[#d2d2d7]'}`} />
+                        <span className={`font-mono text-[12px] text-[#6e6e73] mt-[2px] shrink-0 ${mi === 0 && l.no === '1.1' ? 'text-indigo-600 font-bold' : ''}`}>{l.no}</span>
+                        <span className={`leading-snug ${l.live ? 'text-[#1d1d1f]' : 'text-[#86868b]'}`}>{l.t}</span>
+                        {mi === 0 && l.no === '1.1' && <span className="text-[11px] font-medium text-indigo-600 bg-indigo-500/10 rounded-full px-2 py-[1px] shrink-0">本期</span>}
+                        {l.nw && <span className="text-[11px] font-medium text-sky-600 bg-sky-500/10 rounded-full px-2 py-[1px] shrink-0">{l.nw}</span>}
+                      </li>
+                    ))}
+                  </ul>
+                  {m.fine && <p className="text-[11px] text-[#86868b] leading-relaxed border-t border-[#e5e5ea] pt-3">{m.fine}</p>}
+                </div>
+              )
+            })}
+          </div>
+
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl bg-white ring-1 ring-indigo-500/15 px-6 py-5">
+            <p className="text-[14px] text-[#6e6e73]">{ROADMAP.note}</p>
+            <div className="flex items-center gap-3 shrink-0">
+              <span className="inline-flex items-center gap-1.5 text-[12px] text-[#6e6e73]"><i className="w-2 h-2 rounded-full bg-indigo-600 inline-block" />已上线</span>
+              <span className="inline-flex items-center gap-1.5 text-[12px] text-[#6e6e73]"><i className="w-2 h-2 rounded-full bg-[#d2d2d7] inline-block" />筹备中</span>
             </div>
           </div>
         </div>
