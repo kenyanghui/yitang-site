@@ -80,8 +80,7 @@ section{padding:64px 0}
 .info-grid .v{font-size:16px;font-weight:700}
 .info-grid .v.g{color:var(--gold)}
 .qr-zone{text-align:center;padding:34px 24px}
-.qr-zone .qr{width:180px;height:180px;margin:0 auto 14px;background:repeating-linear-gradient(45deg,#e6e9f5 0 8px,#0a0d16 8px 16px);border:6px solid #e6e9f5;border-radius:8px;display:flex;align-items:center;justify-content:center}
-.qr-zone .qr span{background:#0a0d16;color:var(--gold);padding:4px 10px;border-radius:6px;font-size:12px}
+.qr-zone .qr-img{width:180px;height:180px;margin:0 auto 14px;display:block;background:#fff;border:6px solid #e6e9f5;border-radius:8px;object-fit:contain}
 .qr-zone p{color:var(--dim);font-size:13px}
 .exits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 24px 30px}
 .exit{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px 16px;font-size:13px;color:var(--dim)}
@@ -188,8 +187,8 @@ footer .icp{margin-top:8px;font-size:12px;color:#5a628a}
 <div class="cell"><div class="k">形式</div><div class="v">线下工作坊</div></div>
 </div>
 <div class="qr-zone">
-<div class="qr"><span>/images/wecom-group-qr.png 占位</span></div>
-<p>扫码进群占座（企微群二维码，部署时放置于 /images/wecom-group-qr.png）</p>
+<img class="qr-img" src="/images/wecom-group-qr.png" alt="企业微信活码 · 扫码进群占座" width="180" height="180" loading="lazy">
+<p>扫码进群占座（企业微信活码，长期有效）</p>
 </div>
 <div class="exits">
 <div class="exit"><b>学完去哪 ① 拆AI工具课 ↗</b>逐个吃透真实 AI 软件，人人可学的入门线<br><span class="dom">chai.aibay.asia</span></div>
