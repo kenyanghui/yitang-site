@@ -5,8 +5,8 @@ const navLinks = [
   { path: '/#dual', label: '方法论', hash: 'dual' },
   { path: '/#agenda', label: '课程', hash: 'agenda' },
   { path: '/fde/canvas.html', label: '画布', external: true },
-  { path: '/fde/guide.html', label: '工作坊指南', external: true },
-  { path: '/workshop/first/', label: '第一期自学', external: true },
+  { path: '/fde/guide.html', label: '指南', external: true },
+  { path: '/workshop/first/', label: '共创', external: true },
   { path: '/about', label: '关于' },
 ]
 

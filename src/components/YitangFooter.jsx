@@ -17,8 +17,8 @@ export default function YitangFooter() {
               <li><Link to="/" className="hover:text-[#0071e3] transition-colors">主页</Link></li>
               <li><a href="/fde/" className="hover:text-[#0071e3] transition-colors">报名工作坊</a></li>
               <li><a href="/fde/canvas.html" className="hover:text-[#0071e3] transition-colors">双三角画布</a></li>
-              <li><a href="/fde/guide.html" className="hover:text-[#0071e3] transition-colors">工作坊指南</a></li>
-              <li><a href="/workshop/first/" className="hover:text-[#0071e3] transition-colors">第一期完整自学</a></li>
+              <li><a href="/fde/guide.html" className="hover:text-[#0071e3] transition-colors">指南</a></li>
+              <li><a href="/workshop/first/" className="hover:text-[#0071e3] transition-colors">共创</a></li>
             </ul>
           </div>
           <div>
