@@ -2,7 +2,8 @@ import { Link, useLocation } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 
 const navLinks = [
-  { path: '/#dual', label: '方法论', hash: 'dual' },
+  { path: '/#ymodel', label: 'Y模型', hash: 'ymodel' },
+  { path: '/#dual', label: '双三角', hash: 'dual' },
   { path: '/#agenda', label: '课程', hash: 'agenda' },
   { path: '/fde/canvas.html', label: '画布', external: true },
   { path: '/fde/guide.html', label: '指南', external: true },

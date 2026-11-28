@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { DUAL_TRIANGLE, FLYWHEEL, FUNNEL, AGENDA, FAQ } from '../data/yitang'
+import { Y_MODEL, DUAL_TRIANGLE, FLYWHEEL, FUNNEL, AGENDA, FAQ } from '../data/yitang'
 
 const audience = [
   { k: '想把 AI 变成生产力的人', d: '个人效能党：让 AI 真正替你干活，而不是聊着玩。' },
@@ -77,6 +77,70 @@ export default function Home() {
                   先看课前准备
                 </a>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ymodel" className="py-20 bg-[#f5f5f7] scroll-mt-16">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-center mb-3">{Y_MODEL.title}</h2>
+          <p className="text-center text-[#6e6e73] mb-4 max-w-2xl mx-auto">{Y_MODEL.tagline}</p>
+          <p className="text-center text-[15px] text-indigo-600 font-medium mb-12">{Y_MODEL.motto}</p>
+
+          <div className="grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-8 mb-10 items-center">
+            <div className="hidden lg:flex justify-center">
+              <svg viewBox="0 0 120 200" className="w-[180px] h-[300px]" aria-hidden="true">
+                <path d="M20 20 L60 110 L60 185" fill="none" stroke="#4f46e5" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M100 20 L60 110" fill="none" stroke="#0ea5e9" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+                <circle cx="20" cy="20" r="9" fill="#0ea5e9" />
+                <circle cx="100" cy="20" r="9" fill="#4f46e5" />
+                <circle cx="60" cy="110" r="10" fill="#1d1d1f" />
+                <path d="M60 185 L52 172 L68 172 Z" fill="#4f46e5" />
+                <text x="20" y="8" textAnchor="middle" fontSize="10" fill="#6e6e73">理</text>
+                <text x="100" y="8" textAnchor="middle" fontSize="10" fill="#6e6e73">物</text>
+                <text x="80" y="114" fontSize="10" fill="#6e6e73">抱一</text>
+                <text x="76" y="192" fontSize="10" fill="#6e6e73">践行</text>
+              </svg>
+            </div>
+            <div className="space-y-4">
+              {Y_MODEL.stages.map((st, i) => (
+                <div key={st.k} className="rounded-3xl bg-white shadow-sm ring-1 ring-black/[.04] p-6">
+                  <div className="flex items-baseline gap-3 mb-2">
+                    <span className="text-[13px] font-bold text-indigo-600">0{i + 1}</span>
+                    <span className="text-[17px] font-semibold text-[#1d1d1f]">{st.k}</span>
+                    <span className="text-[12px] text-sky-600 font-medium">{st.y}</span>
+                  </div>
+                  <p className="text-[14px] text-[#1d1d1f] leading-relaxed mb-2">{st.d}</p>
+                  <p className="text-[13px] text-[#6e6e73] leading-relaxed">
+                    <span className="font-semibold text-[#1d1d1f]">落到 FDE 场景：</span>{st.fde}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="rounded-3xl bg-indigo-500/10 p-8 mb-6">
+            <div className="text-[13px] font-semibold text-indigo-600 mb-4">{Y_MODEL.science.label}</div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {Y_MODEL.science.items.map((it) => (
+                <div key={it.k} className="rounded-2xl bg-white p-5">
+                  <div className="text-[14px] font-semibold text-[#1d1d1f] mb-1">{it.k}</div>
+                  <div className="text-[13px] text-[#6e6e73] leading-relaxed">{it.d}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="rounded-3xl bg-white shadow-sm ring-1 ring-black/[.04] p-8">
+            <div className="text-[15px] font-semibold text-[#1d1d1f] mb-4 text-center">{Y_MODEL.combo.title}</div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {Y_MODEL.combo.rows.map((r) => (
+                <div key={r.k} className={`rounded-2xl p-5 ${r.side === 'y' ? 'bg-indigo-500/10' : r.side === 'dt' ? 'bg-sky-500/10' : 'bg-[#f5f5f7]'}`}>
+                  <div className="text-[13px] font-semibold text-[#1d1d1f] mb-1.5">{r.k}</div>
+                  <div className="text-[13px] text-[#6e6e73] leading-relaxed">{r.d}</div>
+                </div>
+              ))}
             </div>
           </div>
         </div>

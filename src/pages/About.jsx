@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { DUAL_TRIANGLE, FLYWHEEL } from '../data/yitang'
+import { Y_MODEL, DUAL_TRIANGLE, FLYWHEEL } from '../data/yitang'
 
 const who = [
   { k: '中小企业老板', d: '人手有限、预算有限，需要的是能直接上手的做法，而不是概念。' },
@@ -54,7 +54,29 @@ export default function About() {
         ))}
       </div>
 
-      <h2 className="text-[15px] font-bold text-[#1d1d1f] mb-4">方法论：双三角与飞轮</h2>
+      <h2 className="text-[15px] font-bold text-[#1d1d1f] mb-4">方法论：Y 模型、双三角与飞轮</h2>
+      <p className="text-[#6e6e73] leading-relaxed mb-4">
+        一堂方法论有三层：Y 模型管方向不偏——目标明确 → 模型稳定 → 复盘迭代，口头禅是「理与物两分，涤心而抱一，循道以践行」。
+        双三角管能力不偏，飞轮管节奏。先立 Y，再画三角，三者叠起来才叫「科学做系统」。
+      </p>
+      <div className="rounded-3xl bg-indigo-500/10 p-6 mb-5">
+        <div className="flex flex-wrap gap-2 mb-3">
+          {Y_MODEL.stages.map((st, i) => (
+            <span key={st.k} className="inline-flex items-center rounded-full bg-white px-3 py-1 text-[13px] text-[#1d1d1f]">
+              <span className="font-bold text-indigo-600 mr-1.5">0{i + 1}</span>{st.k}
+            </span>
+          ))}
+        </div>
+        {Y_MODEL.stages.map((st) => (
+          <p key={st.k} className="text-[13px] leading-relaxed mb-1.5">
+            <span className="font-medium text-indigo-600 mr-1.5">{st.k}</span>
+            <span className="text-[#6e6e73]">{st.d}</span>
+          </p>
+        ))}
+        <p className="text-[13px] text-[#6e6e73] leading-relaxed mt-3">
+          落到 AI FDE 场景：目标明确对应「把一句模糊的提效诉求改写成可验收的场景」，模型稳定对应「固定输入、提示词与流程、输出模板、兜底路径」，复盘迭代对应「每周一个假设、一次复盘、一版模型」。
+        </p>
+      </div>
       <p className="text-[#6e6e73] leading-relaxed mb-5">
         老板学 AI 最大的坑，是把 AI 当成一个单点工具去「学」。一堂双三角方法论把问题分开看：
         人这一侧有三要素，AI 那一侧也有三要素，结果不好往往不是谁的问题，而是某一角不够强。
