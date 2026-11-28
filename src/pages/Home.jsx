@@ -24,12 +24,53 @@ export default function Home() {
             3 小时工作坊：当场画出双三角画布，跑通你的最小 FDE。
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-7 py-3 hover:bg-indigo-500 transition-colors">
+            <a href="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-7 py-3 hover:bg-indigo-500 transition-colors">
               报名工作坊
-            </Link>
+            </a>
             <a href="#dual" className="inline-flex items-center rounded-full border border-black/10 text-[#1d1d1f] text-[15px] font-medium px-7 py-3 hover:bg-black/[.03] transition-colors">
               了解方法论
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative py-14 bg-[#f5f5f7]">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="rounded-3xl bg-white shadow-sm ring-1 ring-indigo-500/15 overflow-hidden">
+            <div className="h-1.5 bg-gradient-to-r from-indigo-600 via-indigo-500 to-sky-500" />
+            <div className="p-8 md:p-12">
+              <div className="inline-flex items-center gap-2 text-[13px] font-medium text-indigo-600 bg-indigo-500/10 rounded-full px-4 py-1.5 mb-5">
+                第一期 · 2026.11.01 已交付 · 完整自学材料已开放
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-[#1d1d1f] mb-4">
+                第一期工作坊 · 完整自学版
+              </h2>
+              <p className="text-[17px] text-[#6e6e73] max-w-3xl leading-relaxed mb-10">
+                ima 知识库 + WorkBuddy 工作流 + 公众号自动流水线，3 小时材料全开放，照着做完就是你的。
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+                <div className="rounded-2xl bg-indigo-500/10 p-6">
+                  <div className="text-3xl font-bold text-indigo-600 mb-2">3 节课</div>
+                  <div className="text-[13px] text-[#6e6e73] leading-relaxed">存 · 50′ / 流 · 55′ / 进化 · 40′<br />双三角四步：选场景 → 定要素 → 联经验 → 做出来</div>
+                </div>
+                <div className="rounded-2xl bg-sky-500/10 p-6">
+                  <div className="text-3xl font-bold text-sky-600 mb-2">11 张打印材料</div>
+                  <div className="text-[13px] text-[#6e6e73] leading-relaxed">学习地图 · 任务卡 · 自检表 · 30 天进化计划 · 复盘卡</div>
+                </div>
+                <div className="rounded-2xl bg-indigo-500/10 p-6">
+                  <div className="text-3xl font-bold text-indigo-600 mb-2">3 件交付物</div>
+                  <div className="text-[13px] text-[#6e6e73] leading-relaxed">你的 AI 知识库 · 一条自动化工作流 · 30 天进化计划</div>
+                </div>
+              </div>
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <a href="/workshop/first/" className="inline-flex items-center gap-2 rounded-full bg-indigo-600 text-white text-[15px] font-medium px-7 py-3 hover:bg-indigo-500 transition-colors">
+                  开始自学 →
+                </a>
+                <a href="/workshop/first/handouts/07-课前准备清单.html" className="inline-flex items-center rounded-full border border-black/10 text-[#1d1d1f] text-[15px] font-medium px-7 py-3 hover:bg-black/[.03] transition-colors">
+                  先看课前准备
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -171,9 +212,9 @@ export default function Home() {
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">下一期 · 待定</h2>
           <p className="text-[#6e6e73] mb-2">地点：广州（具体场地报名后通知）</p>
           <p className="text-[13px] text-[#86868b] mb-10">面向想把 AI 变成生产力 / 生意的人 · 先修要求：无</p>
-          <Link to="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-8 py-3.5 hover:bg-indigo-500 transition-colors">
+          <a href="/fde/" className="inline-flex items-center rounded-full bg-indigo-600 text-white text-[15px] font-medium px-8 py-3.5 hover:bg-indigo-500 transition-colors">
             报名工作坊
-          </Link>
+          </a>
         </div>
       </section>
     </div>

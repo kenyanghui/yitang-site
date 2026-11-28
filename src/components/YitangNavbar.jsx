@@ -6,6 +6,7 @@ const navLinks = [
   { path: '/#agenda', label: '课程', hash: 'agenda' },
   { path: '/fde/canvas.html', label: '画布', external: true },
   { path: '/fde/guide.html', label: '工作坊指南', external: true },
+  { path: '/workshop/first/', label: '第一期自学', external: true },
   { path: '/about', label: '关于' },
 ]
 
@@ -45,7 +46,7 @@ export default function YitangNavbar() {
               <Link key={l.label} to={l.path} className="text-[13px] text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">{l.label}</Link>
             )
           )}
-          <Link to="/fde/" className="text-[13px] font-medium text-white bg-indigo-600 rounded-full px-4 py-1.5 hover:bg-indigo-500 transition-colors">报名</Link>
+          <a href="/fde/" className="text-[13px] font-medium text-white bg-indigo-600 rounded-full px-4 py-1.5 hover:bg-indigo-500 transition-colors">报名</a>
         </div>
         <button className="md:hidden text-[#1d1d1f]" onClick={() => setMenuOpen(!menuOpen)} aria-label="菜单">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -62,7 +63,7 @@ export default function YitangNavbar() {
               <Link key={l.label} to={l.path} onClick={() => goHash(l.hash)} className="block text-[15px] text-[#1d1d1f]">{l.label}</Link>
             )
           )}
-          <Link to="/fde/" className="block text-center text-[14px] font-medium text-white bg-indigo-600 rounded-full px-4 py-2">报名</Link>
+          <a href="/fde/" className="block text-center text-[14px] font-medium text-white bg-indigo-600 rounded-full px-4 py-2">报名</a>
         </div>
       )}
     </nav>

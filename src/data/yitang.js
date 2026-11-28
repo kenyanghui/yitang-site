@@ -6,7 +6,7 @@ export const DUAL_TRIANGLE = {
     label: '人的三要素',
     items: [
       { k: '审美', d: '判断什么是对的、什么是好的产出' },
-      { k: '体系', d: '把目标拆成可执行的流程与结构' },
+      { k: '体系', d: '把目标转化为可执行的流程与结构' },
       { k: '数据', d: '沉淀自己的语料、案例与反馈闭环' },
     ],
   },
@@ -40,7 +40,7 @@ export const FUNNEL = {
   title: '三线出口',
   tagline: '从工作坊出发，三条路径各有去处。',
   lines: [
-    { k: '拆AI工具课', d: '逐个拆透真实 AI 软件，人人可学的入门线', href: 'https://chai.aibay.asia/', external: true, tile: 'bg-sky-500/10', num: 'text-sky-600' },
+    { k: 'AI 工具入门课', d: '逐个吃透真实 AI 软件，人人可学的入门线', href: 'https://chai.aibay.asia/', external: true, tile: 'bg-sky-500/10', num: 'text-sky-600' },
     { k: '建AI工作流', d: '个人 AI 工作流底座，把能力装进系统', href: '#flywheel', tile: 'bg-indigo-500/10', num: 'text-indigo-600' },
     { k: 'FDE 企业定制', d: '驻场式 Forward Deployed Engineer，30 万级咨询交付', href: '#funnel', tile: 'bg-amber-500/10', num: 'text-amber-600' },
   ],
@@ -62,5 +62,5 @@ export const FAQ = [
   { q: '这堂工作坊面向什么人？', a: '想把 AI 变成生产力、甚至变成生意的人。不限技术背景。' },
   { q: '需要什么先修基础？', a: '无。带一台能上网的电脑即可，其余现场一起搭。' },
   { q: '三个小时真能跑通东西吗？', a: '能。75 分钟动手环节目标就是当场画出双三角画布并跑通最小 FDE。' },
-  { q: '错过这一期怎么办？', a: '下一期时间待定，可先通过拆AI工具课和画布材料自学预热。' },
+  { q: '错过这一期怎么办？', a: '下一期时间待定，可先跟着第一期完整自学材料（ima 知识库 + 公众号工作流）从头做一遍。' },
 ]
