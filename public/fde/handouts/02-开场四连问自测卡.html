@@ -29,7 +29,7 @@
 </section>
 <section class="card " data-section="起点画像">
 <div class="card-head"><div class="sec-num">02</div><div><h2>起点画像</h2><p class="sec-desc">「是」的数量只说明起点，不说明能力。关键是下一步补哪一块。</p></div></div>
-<div class="card-body"><div class="result-box"><div><div class="big" id="score02">0 / 4</div><small>「是」的数量</small></div><div class="verdict" id="band02">正在计算起点……</div></div><div class="grid3" style="margin-top:14px"><div class="callout purple" style="margin:0"><strong>0–1 个「是」</strong><br>AI 还是偶尔用的工具。今天先把一个真实任务完整交给它。</div><div class="callout" style="margin:0"><strong>2–3 个「是」</strong><br>已经在用，但还没形成稳定工作台。今天补场景与反馈数据。</div><div class="callout" style="margin:0"><strong>4 个「是」</strong><br>重度用户。今天重点打磨体系，把能力变成可复用的交付物。</div></div></div>
+<div class="card-body"><div class="result-box"><div><div class="big" id="score02">0 / 4</div><small>「是」的数量</small></div><div class="verdict" id="band02">正在计算起点……</div></div><div class="grid3" style="margin-top:14px"><div class="callout purple" style="margin:0"><strong>0–1 个「是」</strong><br>AI 还是偶尔用的工具。今天先把一个真实任务完整交给它。</div><div class="callout" style="margin:0"><strong>2–3 个「是」</strong><br>已经在用，但还没形成稳定工作台。今天补场景与数据：把一个环节的 SOP 写清，把自己的语料存进来。</div><div class="callout" style="margin:0"><strong>4 个「是」</strong><br>重度用户。今天重点打磨体系，把能力变成可复用的交付物。</div></div></div>
 </section>
 <section class="card " data-section="把「否」变成今天的动作">
 <div class="card-head"><div class="sec-num">03</div><div><h2>把「否」变成今天的动作</h2><p class="sec-desc">不要写「我要多学 AI」这种话。写今天 3 小时内能做完的动作。</p></div></div>
@@ -154,7 +154,7 @@ function update02(){
   const band = document.getElementById('band02');
   if(band){
     if(yes <= 1) band.textContent = '起点：AI 还是偶尔用的工具。今天先把一个真实任务完整交给它。';
-    else if(yes <= 3) band.textContent = '起点：已经在用，但还没形成稳定工作台。今天补场景与反馈数据。';
+    else if(yes <= 3) band.textContent = '起点：已经在用，但还没形成稳定工作台。今天补场景与数据：把一个环节的 SOP 写清，把自己的语料存进来。';
     else band.textContent = '起点：重度用户。今天重点打磨体系，把能力变成可复用的交付物。';
   }
 }
