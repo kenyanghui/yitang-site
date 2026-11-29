@@ -34,7 +34,7 @@ export default function YitangFooter() {
         </div>
         <div className="mt-10 pt-6 border-t border-black/[.06] text-[12px] text-[#86868b] flex flex-col md:flex-row justify-between gap-2">
           <span>© 2026 AI FDE 工作坊</span>
-          <span>ICP 备 xxx 号</span>
+          <span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" className="hover:text-[#0071e3] transition-colors">粤ICP备2025399600号</a></span>
         </div>
       </div>
     </footer>
